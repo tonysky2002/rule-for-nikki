@@ -1,5 +1,5 @@
 payload:
-  - DOMAIN-SUFFIX,tgbot-sub.sharewithyou.dpdns.org
+  - DOMAIN-SUFFIX,sharewithyou.dpdns.org
   - IP-CIDR,66.90.99.154/32
   - IP-CIDR,103.209.129.94/32
   - IP-CIDR,103.211.103.216/32
