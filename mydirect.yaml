@@ -20,7 +20,3 @@ payload:
     - DOMAIN-SUFFIX,yhdmjx.com
     - DOMAIN-SUFFIX,co-library.com
     - DOMAIN-SUFFIX,fengshows.com
-    - IP-CIDR,172.64.229.250
-    - IP-CIDR,104.17.212.189
-    - IP-CIDR,104.17.186.212
-    - IP-CIDR,104.17.223.214
