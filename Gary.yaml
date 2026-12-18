@@ -1,6 +1,6 @@
 payload:
   - DOMAIN-SUFFIX,sharewithyou.dpdns.org
-  - DOMAIN-KEYWORD,garysclub
+  - DOMAIN-SUFFIX,garysclub.us.ci
   - IP-CIDR,66.90.99.154/32
   - IP-CIDR,103.209.129.94/32
   - IP-CIDR,103.211.103.216/32
